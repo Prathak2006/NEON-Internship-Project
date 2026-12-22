@@ -1,4 +1,4 @@
-**Project name:** NEON — Neon – Corporate Export & Import Website 
+**Project name:** NEON – Corporate Export & Import Website 
 
 **Type:** Frontend Single-Page Application (SPA)
 
