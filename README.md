@@ -1,8 +1,8 @@
-# NEON — Global Trade & Logistics Website
+# Neon – Corporate Export & Import Website
 
 ## Project Overview
 
-NEON is a responsive corporate homepage developed for an international import, export, sourcing, and logistics business.
+NEON is a responsive homepage developed for an international import, export, sourcing, and logistics business.
 
 The website showcases trade services, product categories, procurement capabilities, supply chain operations, and global business connectivity. It focuses on responsive design, reusable components, maintainable code, and a professional user experience.
 
@@ -100,16 +100,8 @@ npm run dev
 | --- | --- |
 | `npm run dev` | Start development server |
 | `npm run build` | Generate production build |
-| `npm run preview` | Preview production build |
 | `npm run lint` | Check code quality |
 
-## Code Quality
-
-According to the latest technical review:
-
-- ESLint: Passed with zero errors and warnings.
-- Production build: Passed with a bundle size warning.
-- Reusable components and shared styling implemented.
 
 ## Deployment
 
